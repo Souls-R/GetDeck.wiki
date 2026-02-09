@@ -1,0 +1,120 @@
+# GetDeck API 文档
+
+Base URL: `https://api.get-deck.com`
+
+## 认证
+
+- **前端浏览器调用**：需要将你的域名加入白名单
+- **服务端调用**：需要在请求头带上 API Key
+
+```
+X-API-Key: your_api_key
+```
+
+如需接入，请参考 [API 接入申请](#api-接入申请)。
+
+---
+
+## 接口
+
+### POST /deck-code
+
+生成卡组码。
+
+**请求体：**
+
+```json
+{
+  "deck": {
+    "monsters": [12345, 67890],
+    "spells": [11111],
+    "traps": [22222],
+    "extra": [33333]
+  }
+}
+```
+
+**字段说明：**
+
+- `deck` (必填): 卡组数据
+  - `monsters`: 怪兽卡 ID 数组
+  - `spells`: 魔法卡 ID 数组
+  - `traps`: 陷阱卡 ID 数组
+  - `extra`: 额外卡组 ID 数组
+
+> ⚠️ 暂不支持 `side`（副卡组），请勿传入。
+
+**关于卡片 ID：**
+
+卡片 ID 使用**游戏王官方数据库的 ID**，不是 MasterDuel 游戏内id。
+
+以百鸽 API 为例：`https://ygocdb.com/api/v0/?search=青眼白龙`
+
+```json
+{
+  "89631139": {
+    "cid": 4007,
+    "id": 89631139,
+    "cn_name": "青眼白龙",
+    ...
+  }
+}
+```
+
+- 请使用这个长的`id`（89631139）
+
+**响应：**
+
+```json
+{
+  "deck_code": "...",
+  "cached": false
+}
+```
+
+---
+
+### GET /deck/{deck_code}
+
+获取已生成的卡组详情。
+
+**响应：**
+
+```json
+{
+  "deck_code": "...",
+  "deck": {
+    "monsters": [],
+    "spells": [],
+    "traps": [],
+    "extra": []
+  },
+  "card_count": 40,
+  "created_at": 1707500000000
+}
+```
+
+---
+
+### GET /stats
+
+获取统计信息，目前只返回本项目缓存的卡组码数量。
+
+**响应：**
+
+```json
+{
+  "deckCount": 1234 
+}
+```
+
+---
+
+## 示例
+
+```bash
+curl -X POST https://api.get-deck.com/deck-code \
+  -H "Content-Type: application/json" \
+  -H "X-API-Key: your_api_key" \
+  -d '{"deck":{"monsters":[4007],"spells":[],"traps":[],"extra":[]}}'
+```
