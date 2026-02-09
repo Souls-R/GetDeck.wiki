@@ -11,7 +11,7 @@ Base URL: `https://api.get-deck.com`
 X-API-Key: your_api_key
 ```
 
-如需接入，请参考 [API 接入申请](#api-接入申请)。
+如需接入，请参考 [API 接入申请](https://github.com/Souls-R/GetDeck/wiki/API%E2%80%90%E6%8E%A5%E5%85%A5%E7%94%B3%E8%AF%B7)。
 
 ---
 
