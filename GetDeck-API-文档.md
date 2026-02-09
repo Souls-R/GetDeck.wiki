@@ -46,7 +46,7 @@ X-API-Key: your_api_key
 
 **关于卡片 ID：**
 
-卡片 ID 使用**游戏王官方数据库的 ID**，不是 MasterDuel 游戏内id。
+卡片 ID 使用**游戏王官方数据库的 ID**（cid），不是卡片密码（password）。
 
 以百鸽 API 为例：`https://ygocdb.com/api/v0/?search=青眼白龙`
 
@@ -61,7 +61,9 @@ X-API-Key: your_api_key
 }
 ```
 
-- 请使用这个长的`id`（89631139）
+- `id`（89631139）是卡片密码，**不是我们要的**
+- `cid`（4007）是官方数据库 ID，**用这个**
+
 
 **响应：**
 
