@@ -1,6 +1,6 @@
 # API 接入申请
 
-如需调用 GetDeck API，请联系作者申请，在issues里提或者加入[qq群](https://qm.qq.com/q/BMOI04uaNG)。
+如需调用 GetDeck API，请联系作者申请，在issues里提或者加入[qq群](https://qm.qq.com/q/BMOI04uaNG)或加入discord(readme中链接)。
 
 ## 前端调用（嵌入你的网页）
 
