@@ -38,7 +38,7 @@ Base URL: `https://img.get-deck.com`
 
 **缓存：**
 
-- 边缘缓存 7 天（`Cache-Control: public, max-age=604800, s-maxage=604800`）
+- 浏览器强缓存 1 年 + `immutable`，边缘缓存 30 天（`Cache-Control: public, max-age=31536000, s-maxage=2592000, immutable`）
 - CORS 全开（`Access-Control-Allow-Origin: *`）
 
 ---
