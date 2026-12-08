@@ -4,6 +4,9 @@
 
 Base URL: `https://img.get-deck.com`
 
+
+**提醒：可以直连百鸽的卡图cdn源 https://ygocdb.com/api#cdn.233.momobako.com ，速度更快。需要 CORS 跨域、英文卡图或统一多语言路径时用 img.get-deck.com。**
+
 ---
 
 ## GET /{lang}/{password}
