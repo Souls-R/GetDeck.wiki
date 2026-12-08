@@ -2,7 +2,7 @@
 
 公开接口，无需 API Key，无需白名单，可直接调用。
 
-Base URL: `https://api.get-deck.com`
+Base URL: `https://api.get-deck.com` （国内加速节点：https://eo-api.get-deck.com）
 
 ---
 
