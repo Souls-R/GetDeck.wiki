@@ -1,6 +1,6 @@
 # GetDeck API 文档
 
-Base URL: `https://api.get-deck.com`
+Base URL: `https://api.get-deck.com` （国内加速节点：https://eo-api.get-deck.com）
 
 ## 认证
 
