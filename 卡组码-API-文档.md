@@ -137,23 +137,9 @@ X-API-Key: your_api_key
 
 ### GET /deck/{deck_code}
 
-获取已生成的卡组详情。
+实时查询公开卡组码详情（**该接口已独立开放为公开接口，无需 API Key 与白名单，每次请求均实时查询无缓存**）。
 
-**响应：**
-
-```json
-{
-  "deck_code": "...",
-  "deck": {
-    "monsters": [],
-    "spells": [],
-    "traps": [],
-    "extra": []
-  },
-  "card_count": 40,
-  "created_at": 1707500000000
-}
-```
+完整参数与用法请参见：[卡组码查询 API 文档](https://github.com/Souls-R/GetDeck/wiki/%E5%8D%A1%E7%BB%84%E7%A0%81%E6%9F%A5%E8%AF%A2-API-%E6%96%87%E6%A1%A3)。
 
 ---
 

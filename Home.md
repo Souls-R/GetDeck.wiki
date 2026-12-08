@@ -1,6 +1,8 @@
 Welcome to the GetDeck wiki!
 
-[卡组码 API](https://github.com/Souls-R/GetDeck/wiki/GetDeck-API-%E6%96%87%E6%A1%A3)（生成卡组码，需认证）
+[卡组码 API](https://github.com/Souls-R/GetDeck/wiki/%E5%8D%A1%E7%BB%84%E7%A0%81-API-%E6%96%87%E6%A1%A3)（生成卡组码，需认证）
+
+[卡组码查询 API](https://github.com/Souls-R/GetDeck/wiki/%E5%8D%A1%E7%BB%84%E7%A0%81%E6%9F%A5%E8%AF%A2-API-%E6%96%87%E6%A1%A3)（公开接口，无需认证）
 
 [卡片信息 API](https://github.com/Souls-R/GetDeck/wiki/%E5%8D%A1%E7%89%87%E4%BF%A1%E6%81%AF-API-%E6%96%87%E6%A1%A3)（公开接口，无需认证）
 
