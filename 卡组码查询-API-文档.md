@@ -8,20 +8,20 @@ Base URL: `https://api.get-deck.com`（国内加速节点：`https://eo-api.get-
 
 ## GET /deck/{deck_code}
 
-根据游戏王官方卡组码（Master Duel / Yu-Gi-Oh! Neuron 公开卡组码）实时查询卡组构筑详情。
+根据游戏王官方卡组码（Master Duel / Yu-Gi-Oh! Neuron 公开卡组码）实时查询卡组构筑详情，返回当前卡组码内容。
 
-> 兼容路径别名：`GET /v2/deck/{deck_code}`，行为与响应结构完全一致。
 
 **路径参数：**
 
 | 参数 | 类型 | 必填 | 说明 |
 |------|------|------|------|
-| `deck_code` | string | 是 | 6~12 位字母数字卡组码（大小写不敏感，如 `2ym4g6w`） |
+| `deck_code` | string | 是 | 字母数字卡组码（大小写不敏感，如 `2ym4g6w`） |
 
 **查询范围：**
 
-- 支持任意通过 Master Duel / Yu-Gi-Oh! Neuron 发布的**公开卡组码**（注：Konami 官方公开检索仅收录主卡组 $\ge 40$ 张的公开卡组）
-- 通过 GetDeck 生成的不足 40 张卡组码同样支持查询
+- 支持任意通过 Master Duel / Yu-Gi-Oh! Neuron 发布的**公开卡组码**
+- Konami 官方对于主卡组 $\ge 40$ 张的卡组码才能设为公开
+- 主卡组不足 40 张的卡组码，如果通过 GetDeck 生成则支持查询
 
 ---
 
@@ -85,8 +85,8 @@ Base URL: `https://api.get-deck.com`（国内加速节点：`https://eo-api.get-
 
 **缓存与跨域：**
 
-- **无缓存实时查询**：服务端与边缘节点均不缓存查询结果（`Cache-Control: no-store, no-cache, must-revalidate`），每次请求均实时查询官方数据库，确保卡组修改或删除后立即反映最新状态
-- CORS 全开（`Access-Control-Allow-Origin: *`）
+- **无缓存实时查询**：不缓存查询结果（`Cache-Control: no-store, no-cache, must-revalidate`），每次请求均实时查询官方数据库
+- CORS 已完全开放（`Access-Control-Allow-Origin: *`）
 
 ---
 
